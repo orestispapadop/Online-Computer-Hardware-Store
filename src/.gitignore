@@ -1,0 +1,15 @@
+# Ignore IDE folders
+.vscode/
+.idea/
+.vs/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore backup or cache
+*.tmp
+*.log
+
+# Ignore misc folder with images
+misc/
